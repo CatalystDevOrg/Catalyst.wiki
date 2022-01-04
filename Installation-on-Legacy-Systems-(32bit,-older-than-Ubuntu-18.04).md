@@ -1,0 +1,1 @@
+To install on legacy systems that are 32bit and older than Ubuntu 18.04 you may have issues installing. 
